@@ -1,0 +1,17 @@
+{
+  "login": {
+    "url": "https://healthapp.yaksha.com/",
+    "username": "admin",
+    "password": "pass123"
+  },
+  "patient": {
+    "salutation": "Mr.",
+    "firstName": "Shubham",
+    "middleName": "Kumar",
+    "lastName": "Doe",
+    "phoneNumber": "5551234",
+    "address": "123 Maple Street",
+    "country": "India",
+    "gender": "Male"
+  }
+}

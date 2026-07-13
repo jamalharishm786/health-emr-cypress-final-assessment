@@ -1,0 +1,17 @@
+const { defineConfig } = require('cypress');
+
+module.exports = defineConfig({
+  e2e: {
+    baseUrl: 'https://healthapp.yaksha.com/',
+    viewportWidth: 1366,
+    viewportHeight: 768,
+    defaultCommandTimeout: 10000,
+    pageLoadTimeout: 60000,
+    screenshotOnRunFailure: true,
+    video: true,
+
+    setupNodeEvents(on, config) {
+      return config;
+    }
+  }
+});
